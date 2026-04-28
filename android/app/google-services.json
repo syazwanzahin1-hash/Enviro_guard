@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "900598849839",
+    "firebase_url": "https://smart-security-app-f02b9-default-rtdb.asia-southeast1.firebasedatabase.app",
+    "project_id": "smart-security-app-f02b9",
+    "storage_bucket": "smart-security-app-f02b9.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:900598849839:android:eb94b3e8b446841389c1da",
+        "android_client_info": {
+          "package_name": "com.example.smart_security_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDq9C6T3BkNn1bRcVpHkrtKn3REiTx6-g0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
